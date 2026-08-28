@@ -1,0 +1,135 @@
+<!DOCTYPE html> <html lang="es"><head> <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+            <link rel="icon" href="images\orion.jpg" > <title>Proyectos </title><link rel="stylesheet" href="css\style.css">
+            <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+        </head>
+        
+        <body><header>
+                <div class="botones">
+                    <a href="https://orioncarvajal.rf.gd" class="proyectos">
+                        <button>Inicio</button>
+                    </a>
+
+                    <a href="https://orioncarvajal.rf.gd/cvsoft.html" class="hoja_de_vida" target="_blank">
+                        <button >Hoja de vida</button>
+                    </a>
+                </div>
+
+                <div class="header-container">
+                    <button id="theme-toggle" class="btn-mode">Cambiar Modo</button>
+                </div>
+
+                <div class="form-container">
+                    <h1 class="titulo_principal">Orion Dionisio Raigosa Carvajal </h1><div>
+                        <img class="efecto-imagen" src="images\orion.jpg">
+                    </div> 
+                </div> </header>         
+              
+    <h2> Experiencias</h2>
+    <div class="seccion-habilidades-ingenieriles"><br><br>
+        <p>si haces click sobre los iconos veras los diferentes proyectos en los que he participado</p>
+        <br>
+        
+        <div class="w3-row-padding w3-center w3-margin-top">
+          
+          <div class="w3-col l3 m6 w3-margin-bottom">
+            <div class="w3-card w3-padding w3-round-large pestana-link w3-light-grey" onclick="abrirIngenieria(event, 'Mecanica')" style="cursor:pointer;">
+              <h3>Ingeniería Mecánica</h3>
+              <img src="images/logo_ing_mecanica.png" style="width:60px;">
+            </div>
+          </div>
+
+          <div class="w3-col l3 m6 w3-margin-bottom">
+            <div class="w3-card w3-padding w3-round-large pestana-link" onclick="abrirIngenieria(event, 'Electronica')" style="cursor:pointer;">
+              <h3>Ingeniería Electrónica</h3>
+              <img src="images/logo_ing_electronica.png" style="width:60px;">
+            </div>
+          </div>
+
+          <div class="w3-col l3 m6 w3-margin-bottom">
+            <div class="w3-card w3-padding w3-round-large pestana-link" onclick="abrirIngenieria(event, 'Software')" style="cursor:pointer;">
+              <h3>Ingeniería de Software</h3>
+              <img src="images/logo_ing_software.jpg" style="width:60px;">
+            </div>
+          </div>
+
+          <div class="w3-col l3 m6 w3-margin-bottom">
+            <div class="w3-card w3-padding w3-round-large pestana-link" onclick="abrirIngenieria(event, 'Mecatronica')" style="cursor:pointer;">
+              <h3>Ingeniería Mecatrónica</h3>
+              <img src="images/logo_ing_mecatronica.png" style="width:60px;">
+            </div>
+          </div>
+        </div>
+
+        <div class="w3-container w3-margin-top w3-padding-16">
+
+          <div id="Mecanica" class="w3-container contenido-ingenieria w3-animate-opacity">
+            <div class="w3-panel w3-leftbar w3-border-teal w3-pale-green w3-padding-16 w3-round-right">
+              <h4>Proyectos de Ingeniería Mecánica</h4>
+              <p>Diseño de sistemas mecánicos asistidos por computadora, modelado 3D de piezas de maquinaria y simulación de esfuerzos estructurales mediante herramientas CAD avanzadas como Solidworks y Autodesk Inventor.</p>
+            </div>
+          </div>
+
+          <div id="Electronica" class="w3-container contenido-ingenieria w3-hide w3-animate-opacity">
+            <div class="w3-panel w3-leftbar w3-border-teal w3-pale-green w3-padding-16 w3-round-right">
+              <h4>Proyectos de Ingeniería Electrónica</h4>
+              <p><strong>Control de Parqueadero Digital:</strong> Prototipo automatizado para monitoreo de ocupación (capacidad de 14 vehículos) implementado con lógica digital secuencial utilizando contadores integrados 74LS192, decodificadores 74LS47 y visualización en displays de 7 segmentos.</p>
+            </div>
+          </div>
+
+          <div id="Software" class="w3-container contenido-ingenieria w3-hide w3-animate-opacity">
+            <div class="w3-panel w3-leftbar w3-border-teal w3-pale-green w3-padding-16 w3-round-right">
+              <h4>Proyectos de Ingeniería de Software</h4>
+              <p><strong>MangaBeat:</strong> Plataforma web interactiva desarrollada para la integración de lectura de mangas en línea con un reproductor de música sincronizado de fondo.</p>
+              <p><strong>Calculadora Web Avanzada:</strong> Aplicación interactiva con procesamiento matemático y un sistema dinámico de cambio de interfaz (Modo Claro / Modo Oscuro) administrado mediante variables nativas CSS.</p>
+            </div>
+          </div>
+
+          <div id="Mecatronica" class="w3-container contenido-ingenieria w3-hide w3-animate-opacity">
+            <div class="w3-panel w3-leftbar w3-border-teal w3-pale-green w3-padding-16 w3-round-right">
+              <h4>Proyectos de Ingeniería Mecatrónica</h4>
+              <p>Sistemas integrados de automatización industrial y control de procesos. Enlace directo entre hardware y software mediante programación de microcontroladores, automatización de celdas de manufactura y control de servomecanismos complejos.</p>
+            </div>
+          </div>
+
+        </div>
+        </div> <div class="seccion-habilidades">
+        <h2>Herramientas y habilidades</h2><br>
+        <p>Soy un apasionado por la ingeniería en general, en especial por la ingeniería de software y la ingeniería electrónica.</p>
+        <br>
+        <div class="contenedor-boton">
+            <button id="btn-tecnologias" onclick="toggleTecnologias()">Ver</button>
+        </div>
+
+        <div id="bloque-tecnologias" class="oculto">
+            <div class="contenedor-flex">
+                <div class="habilidad"><span>Html5</span><img src="images/html.jpg"></div>
+                <div class="habilidad"><span>CSS3</span><img src="images/css.jpg"></div>
+                <div class="habilidad"><span>JavaScript</span><img src="images/javascript.jpg"></div>
+                <div class="habilidad"><span>SQL Server</span><img src="images/sql.jpg"></div>
+                <div class="habilidad"><span>Python</span><img src="images/python.jpg"></div>
+                <div class="habilidad"><span>PowerBI</span><img src="images/powerbi.png"></div>
+                <div class="habilidad"><span>Proteus</span><img src="images\proteus.png"></div>
+                <div class="habilidad"><span>Autocad eléctrico</span><img src="images\AutocadElectrical.jpg"></div>
+                <div class="habilidad"><span>Autodesk inventor</span><img src="images\inventor.jpg"></div>
+                <div class="habilidad"><span>Solidworks</span><img src="images\solidworks.jpg"></div>
+            </div>
+        </div>
+    </div>
+
+  <div class="mi-footer-personalizado w3-center">
+        <img class="footer-firma" src="images\Orion_Carvajal.jpg" alt="Firma Orion Carvajal">
+        <br>
+        <div class="redes-contenedor"> 
+            <p class="texto-redes">Redes</p>
+            <button class="copiar" data-texto="gordio26@gmail.com"><img class="footer_redes" src="images\logo_correo.png"></button>
+            <button class="copiar" data-texto="https://github.com/gordio26/repositorio"><img class="footer_redes" src="images\logo_github.png"></button>
+            <button class="copiar" data-texto="https://www.linkedin.com/in/orion-dionisio-raigosa-carvajal-24417381"><img class="footer_redes" src="images\logo_linkind.png"></button>
+        </div>
+        <br>
+        <p class="texto-desarrollador">Desarrollado por <a href="#" style="color: inherit; font-weight: bold;">Orion Carvajal</a></p>
+    </div>
+
+    <script src="js\script.js"></script>
+</body>
+</html>

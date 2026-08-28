@@ -1,0 +1,110 @@
+<!-- estamos aprendiendo  -->
+
+<!-- aquì tenemos una "plantilla" de las etiquetas y atributos que hemos usado en el transcurso del curso  -->
+
+<!DOCTYPE html> <!-- le decimos al navegador sobre que versìon estamos eyendo en este caso a version 5 o sea html5 http://www.w3schools.com/tags/tag_DOCTYPE.asp   -->
+<html lang="es"><!-- La etiqueta que define la raíz de un documento HTML  y el atributo lang es fundamental para la accesibilidad (lectores de pantalla), motores de búsqueda (SEO) y herramientas de traducción, permitiendo una correcta interpretación y pronunciación del texto"-->
+        <head> <!-- elemento contiene metainformación sobre la página HTML. -->
+            <meta charset="UTF-8"><!-- la etiqueta meta definen metadatos (información interna) sobre un documento. No son visibles para el usuario, pero son cruciales para que navegadores, buscadores (SEO) y redes sociales entiendan y visualicen correctamente el contenido de la página, como descripciones, autores, juegos de caracteres y ajustes de vista móvil la etiqueta meta es la que recoge la informacion  atributo charset en una etiqueta <meta> de HTML se utiliza para definir el conjunto de caracteres (character encoding) que utilizará el documento, permitiendo al navegador interpretar y mostrar correctamente los símbolos, letras acentuadas y caracteres especiales -->
+            
+            <meta name="viewport" content="width=device-width, initial-scale=1.0"><!--  -->
+
+
+            <link rel="icon" href="images\orion.jpg" > <!-- aquì cargamos el favicon -->
+            
+            <title>Carta de  presentación </title><!-- elemento especifica un título para la página HTML (que se muestra en la barra de título del navegador o en la pestaña de la página). -->
+           <link rel="stylesheet" href="css\style.css"><!--  -->
+        
+        </head><!-- aquì cerramos la etiqueta html -->
+        
+        <body><!-- elemento define el cuerpo del documento y sirve de contenedor para todo el contenido visible -->
+           <header>
+    <div class="header-container">
+        <button id="theme-toggle" class="btn-mode">Cambiar Modo</button>
+        
+        <div class="botones">
+            <a href="https://orioncarvajal.rf.gd/proyectos.html" class="proyectos">
+                <button>Proyectos</button>
+            </a>
+            <a href="https://orioncarvajal.rf.gd/cvsoft.html" class="hoja_de_vida" target="_blank">
+                <button>Hoja de vida</button>
+            </a>
+        </div>
+    </div>
+    
+    <div class="form-container">
+        <h1 class="titulo_principal">Orion Dionisio Raigosa Carvajal</h1>
+        <img class="efecto-imagen" src="images/orion.jpg">
+    </div>  
+</header>
+                <div ><!-- define una seccion del documento -->
+
+                    <h2>Quien soy como programador</h2>
+                    <br>
+                    <p id="mensajeExito" class="hidden">¡Hola a todos! Mi nombre es Orion Carvajal. Como ingeniero mecatrónico, he integrado la programación en 															diversos proyectos, utilizando JavaScript para lógica web y lenguajes de marcado como HTML. En esta ocasión, 														los guiaré en el mundo del frontend y el diseño estructurado de bases de datos (SQL) Además, he usado TypeScript y configurado servidores de forma física.
+                        <p>
+
+                </div><!--  -->
+
+                <br><br>
+            <!-- cerramos el div -->
+            
+            <div class="seccion-habilidades">
+    <h2>Herramientas y habilidades</h2><br>
+                
+    <p>Soy un apasionado por la ingeniería en general, en especial por la ingeniería de software. Me gusta aprender constantemente, admiro la naturaleza  trabajar en un entorno equilibrado, apasionado al ciclismo y un promotor de los derechos de los animales. </p>  <br>  
+                <div class="contenedor-boton">
+        <button id="btn-tecnologias" onclick="toggleTecnologias()">Ver</button>
+    </div>
+
+    <div id="bloque-tecnologias" class="oculto">
+        <div class="contenedor-flex">
+            <div class="habilidad">
+                <span>Html5</span>
+                <img src="images/html.jpg">
+            </div>
+
+            <div class="habilidad">
+                <span>CSS3</span>
+                <img src="images/css.jpg">
+            </div>
+
+            <div class="habilidad">
+                <span>JavaScript</span>
+                <img src="images/javascript.jpg">
+            </div>
+
+            <div class="habilidad">
+                <span>SQL Server</span>
+                <img src="images/sql.jpg">
+            </div>
+
+            <div class="habilidad">
+                <span>Python</span>
+                <img src="images/python.jpg">
+            </div>
+
+            <div class="habilidad">
+                <span>PowerBI</span>
+                <img src="images/powerbi.png">
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="mi-footer-personalizado w3-center">
+        <img class="footer-firma" src="images\Orion_Carvajal.jpg" alt="Firma Orion Carvajal">
+        <br>
+        <div class="redes-contenedor"> 
+            <p class="texto-redes">Redes</p>
+            <button class="copiar" data-texto="gordio26@gmail.com"><img class="footer_redes" src="images\logo_correo.png"></button>
+            <button class="copiar" data-texto="https://github.com/gordio26/repositorio"><img class="footer_redes" src="images\logo_github.png"></button>
+            <button class="copiar" data-texto="https://www.linkedin.com/in/orion-dionisio-raigosa-carvajal-24417381"><img class="footer_redes" src="images\logo_linkind.png"></button>
+        </div>
+        <br>
+        <p class="texto-desarrollador">Desarrollado por <a href="#" style="color: inherit; font-weight: bold;">Orion Carvajal</a></p>
+    </div>
+    <script src="js/script.js"></script>
+        </body><!-- aqi cerramos el body -->
+</html><!-- aqui cerramos nuestro texto -->

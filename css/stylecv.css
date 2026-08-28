@@ -1,0 +1,221 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+:root {
+    --bg-body: #ffffff;
+    --bg-card: #f0f0f0; /* Color para tarjetas en modo claro */
+    --color-text: #000000;
+}
+
+body.dark-mode {
+    --bg-body: #121212;
+    --bg-card: #1e1e1e; /* Color para tarjetas en modo oscuro */
+    --color-text: #ffffff;
+}
+
+body {
+    background-color: var(--bg-body);
+    color: var(--color-text);
+    transition: background 0.4s ease, color 0.4s ease;
+}
+
+/* ==========================================
+   BOTONES GENERALES Y ENCABEZADO
+   ========================================== */
+button {
+    transition-duration: 0.4s;
+    border-radius: 1.5em;
+    padding: 8px 16px;
+    cursor: pointer;
+    border: 1px solid #ccc;
+    background-color: var(--bg-body);
+    color: var(--color-text);
+}
+
+button:hover {
+    background-color: var(--color-text);
+    color: var(--bg-body);
+}
+
+#btn-tecnologias {
+    padding: 15px 32px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 25px;
+    background-color: #222;
+    color: white;
+    border: none;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+#btn-tecnologias:hover {
+    background-color: #444;
+    color: white;
+    transform: scale(1.05);
+}
+
+header {
+    display: block !important;
+    width: 100%;
+}
+
+.header-container {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    width: 100%;
+    padding: 15px 30px;
+    box-sizing: border-box;
+}
+
+.botones {
+    display: flex !important;
+    gap: 15px !important;
+}
+
+.header-container button {
+    padding: 8px 18px !important;
+    font-size: 14px !important;
+    border-radius: 20px !important;
+}
+
+.form-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px auto;
+    max-width: 600px;
+}
+
+/* ==========================================
+   ANIMACIONES Y HABILIDADES
+   ========================================== */
+.efecto-imagen {
+    width: 200px;
+    animation: latido 5s ease-in-out forwards;
+}
+
+@keyframes latido {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.3); }
+    100% { transform: scale(1); }
+}
+
+.oculto {
+    display: none !important;
+}
+
+.contenedor-flex {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center;
+}
+
+.habilidad {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: all 0.4s ease;
+}
+
+.habilidad span { 
+    font-weight: bold;
+    margin-bottom: 10px;
+    background: transparent;
+}
+
+.habilidad img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    background: transparent;
+    transition: all 0.4s ease;
+}
+
+.habilidad, .form-container, footer {
+    background-color: var(--bg-card);
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* ==========================================
+   FOOTER Y REDES SOCIALES CORREGIDOS
+   ========================================== */
+footer, .mi-footer-personalizado {
+    background-color: #009688 !important; /* Color w3-teal */
+    color: #ffffff !important;
+    transition: all 0.4s ease;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    margin-top: 40px !important;
+    width: 100% !important;
+    padding: 30px 20px !important;
+    box-sizing: border-box !important;
+}
+
+/* Control estricto de la firma */
+img.footer-firma, .footer-firma {
+    width: auto !important;
+    max-width: 180px !important;
+    height: auto !important;
+    margin: 0 auto 15px auto !important;
+    border-radius: 8px !important;
+    display: block !important;
+    object-fit: contain !important;
+}
+
+.texto-redes, .texto-desarrollador {
+    margin-bottom: 10px !important;
+    font-weight: bold !important;
+    color: #ffffff !important;
+}
+
+.texto-desarrollador a {
+    color: #ffffff !important;
+    text-decoration: underline !important;
+}
+
+/* Botones que envuelven los iconos */
+button.copiar {
+    background: transparent !important;
+    border: none !important;
+    padding: 5px !important;
+    margin: 0 6px !important;
+    cursor: pointer !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 42px !important;
+    height: 42px !important;
+    transition: transform 0.2s ease !important;
+}
+
+button.copiar:hover {
+    background: transparent !important;
+    transform: scale(1.15) !important;
+}
+
+/* Iconos de redes sociales fijados a 30px */
+img.footer_redes, .footer_redes {
+    width: 30px !important;
+    height: 30px !important;
+    max-width: 30px !important;
+    max-height: 30px !important;
+    object-fit: contain !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    pointer-events: none !important;
+}

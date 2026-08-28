@@ -1,0 +1,259 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+:root {
+    --bg-body: #ffffff;
+    --bg-card: #f0f0f0; /* Color para tarjetas en modo claro */
+    --color-text: #000000;
+}
+
+body.dark-mode {
+    --bg-body: #121212;
+    --bg-card: #1e1e1e; /* Color para tarjetas en modo oscuro */
+    --color-text: #ffffff;
+}
+
+body {
+    background-color: var(--bg-body);
+    color: var(--color-text);
+    transition: background 0.4s ease, color 0.4s ease;
+}
+button
+{
+   transition-duration: 0.4s;
+    border-radius: 1.5em;
+    padding: 8px 16px; /* Tamaño normal y sutil para la cabecera */
+    cursor: pointer;
+    border: 1px solid #ccc;
+    background-color: var(--bg-body);
+    color: var(--color-text);
+}
+
+
+button:hover {
+ background-color: var(--color-text);
+    color: var(--bg-body);
+}
+#btn-tecnologias {
+    padding: 15px 32px; /* Este sí se queda grande y llamativo */
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 25px;
+    background-color: #222; /* Color oscuro elegante por defecto */
+    color: white;
+    border: none;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+#btn-tecnologias:hover {
+    background-color: #444;
+    color: white;
+    transform: scale(1.05);
+}
+/* 1. CONTENEDOR PRINCIPAL DEL ENCABEZADO */
+header {
+    display: block !important; /* Desactiva cualquier flexbox viejo en el header */
+    width: 100%;
+}
+.header-container {
+    display: flex !important;
+    justify-content: space-between !important; /* Modo a la izquierda, botones a la derecha */
+    align-items: center !important;
+    width: 100%;
+    padding: 15px 30px;
+    box-sizing: border-box;
+}
+.botones {
+    display: flex !important;
+    gap: 15px !important; /* Separación entre Proyectos y Hoja de Vida */
+}
+.header-container button {
+    padding: 8px 18px !important; /* Tamaño normal y elegante */
+    font-size: 14px !important;
+    border-radius: 20px !important;
+}
+.form-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px auto;
+    max-width: 600px; /* Para que mantenga un tamaño elegante en la laptop */
+}
+
+ .efecto-imagen {
+  width: 200px;
+  /* Se ejecuta una sola vez y se queda con el estado inicial */
+  animation: latido 5s ease-in-out forwards;
+}
+/* Definimos el movimiento */
+@keyframes latido {
+  0% {
+    transform: scale(1); /* Tamaño original */
+  }
+  50% {
+    transform: scale(1.3); /* Crece un 30% a la mitad del tiempo */
+  }
+  100% {
+    transform: scale(1); /* Vuelve al tamaño original */
+  }
+}
+/* Contenedor que agrupa todas las habilidades */
+.oculto {
+    display: none !important;
+}
+
+.contenedor-flex {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center;
+}
+
+/* Estilo para cada tarjeta individual */
+.habilidad
+{background-color: var(--bg-calculadora); 
+    color: var(--color-h1);  
+    transition: all 0.4s ease;
+    display: flex;
+    flex-direction: column; /* Texto arriba, imagen abajo */
+    align-items: center;
+    margin: 20px;
+    background: white; /* Les da un fondo blanco tipo tarjeta */
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.habilidad span
+{ 
+    
+    
+    font-weight: bold;
+    margin-bottom: 10px; /* Espacio entre el texto y la imagen */
+}
+
+.habilidad img {
+
+  background-color: var(--bg-calculadora); 
+    color: var(--color-h1);
+    transition: all 0.4s ease;
+    width: 80px;
+    height: 80px;
+    object-fit: contain; /* Evita que las imágenes se deformen */
+}
+
+footer {
+    background-color: var(--bg-card);
+    color: var(--color-text);
+    transition: all 0.4s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px auto;
+    max-width: 100%;
+    padding: 24px 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}/* Contenedor general corregido con el color verde azulado que te gusta */
+.mi-footer-personalizado {
+    background-color: #009688 !important; /* El color w3-teal exacto en código HEX */
+    color: #ffffff !important;           /* Fuerza el texto a ser blanco siempre */
+    transition: all 0.4s ease;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    margin-top: 40px !important;
+    width: 100% !important;
+    padding: 30px 20px !important;
+    box-sizing: border-box !important;
+   
+}
+
+/* Control absoluto de la imagen en celulares y laptops */
+img.footer-firma {
+    width: 100% !important;
+    max-width: 320px !important; /* Tamaño ideal para que en móvil no desborde */
+    height: auto !important;     /* Mantiene la proporción perfecta de la firma */
+    margin: 0 auto 15px auto !important;
+    border-radius: 12px !important;
+    display: block !important;
+    object-fit: contain !important;
+     border-radius: 10px;
+}
+
+/* Estilos de refuerzo para textos internos */
+.texto-redes {
+    margin-bottom: 10px !important;
+    font-weight: bold !important;
+    color: #ffffff !important;
+}
+
+.texto-desarrollador {
+    color: #ffffff !important;
+}
+
+.texto-desarrollador a {
+    color: #ffffff !important;
+    text-decoration: underline !important;
+}
+
+/* Iconos de redes sociales */
+.footer_redes {
+    text-decoration: none;
+    color: inherit;
+    width: 30px;
+    height: 30px;
+    border-radius: 5px;
+}
+
+
+/* Aplica esto a lo que quieras que resalte como "caja" */
+.habilidad, .form-container, footer {
+    background-color: var(--bg-card); /* Cambia automáticamente */
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Los span e imágenes no necesitan fondo, así verán lo que hay detrás */
+.habilidad span, .habilidad img {
+    background: transparent; 
+}
+/* =======================================================
+   REGLAS DE REFUERZO DE REDES (Ponlas al final del CSS)
+   ======================================================= */
+
+/* Limpiamos por completo la caja del botón para que solo quede el icono visible */
+button.copiar {
+    background: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 10px !important;
+    cursor: pointer !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    display: inline-block !important;
+    position: relative !important;
+    z-index: 999 !important; /* Lo empuja al frente para capturar el clic obligatoriamente */
+    transition: transform 0.2s ease !important;
+}
+
+/* Efecto hover suave */
+button.copiar:hover {
+    background: transparent !important;
+    transform: scale(1.15) !important;
+}
+
+/* Forzamos a que la imagen dentro del botón responda correctamente */
+button.copiar img.footer_redes {
+    width: 35px !important; /* Tamaño cómodo para hacer clic */
+    height: 35px !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    pointer-events: none !important; /* El clic atraviesa la imagen y activa el botón */
+}
+
